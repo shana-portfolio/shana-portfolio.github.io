@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: 1109502920-boop/shana-portfolio
-          ref: c2de45a0eb77e5b45f7c3ae6e9c2bed96f412d39
+          ref: b9ef0e24d405a55cc0357d02c42e0286083073ff
           persist-credentials: false
       - uses: actions/configure-pages@v5
       - name: Verify and assemble static files
@@ -30,7 +30,7 @@ jobs:
           for bundle in portfolio demos protocolx pets font; do
             unzip -nq "$bundle.zip" -d _site
           done
-          echo 'd8180178fc25a42a30dd8a3860ae3f051a5ac4cc1673ef535b90caa4a8928686  additions.zip' | sha256sum -c -
+          echo 'c05680f7d981ef5f38f22225fcaa4a3e37feb0ee0a52dc9f89dbb2e99bea9087  additions.zip' | sha256sum -c -
           unzip -oq additions.zip -d _site
           test -s _site/trials/food/index.html
           test -s _site/trials/star/index.html
